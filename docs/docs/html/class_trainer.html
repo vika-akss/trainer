@@ -1,0 +1,398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trainer: Класс Trainer</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Trainer
+   </div>
+   <div id="projectbrief">Тренажер английских слов</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_trainer.html','','class_trainer-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Trainer</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для управления процессом тренировки  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_trainer_8h_source.html">Trainer.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a86a2d2d945a4e1fef554a26c357a560e" id="r_a86a2d2d945a4e1fef554a26c357a560e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86a2d2d945a4e1fef554a26c357a560e">Trainer</a> (const <a class="el" href="class_dictionary.html">Dictionary</a> &amp;<a class="el" href="#ad974a6a1741ec42c631d63076c722583">dictionary</a>, const std::string &amp;mistakesFile)</td></tr>
+<tr class="memdesc:a86a2d2d945a4e1fef554a26c357a560e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор тренера  <br /></td></tr>
+<tr class="memitem:ae233f2f034be3db85e01cf868c81e27e" id="r_ae233f2f034be3db85e01cf868c81e27e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_word.html">Word</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae233f2f034be3db85e01cf868c81e27e">getNextWord</a> ()</td></tr>
+<tr class="memdesc:ae233f2f034be3db85e01cf868c81e27e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает следующее слово для тренировки  <br /></td></tr>
+<tr class="memitem:a1e1b7bb77e1ca9139cfc90d309b22368" id="r_a1e1b7bb77e1ca9139cfc90d309b22368"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e1b7bb77e1ca9139cfc90d309b22368">checkAnswer</a> (const <a class="el" href="struct_word.html">Word</a> &amp;word, const std::string &amp;userAnswer)</td></tr>
+<tr class="memdesc:a1e1b7bb77e1ca9139cfc90d309b22368"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет ответ пользователя  <br /></td></tr>
+<tr class="memitem:a511c27f71fd83573d8d8537eb35eac82" id="r_a511c27f71fd83573d8d8537eb35eac82"><td class="memItemLeft" align="right" valign="top"><a id="a511c27f71fd83573d8d8537eb35eac82" name="a511c27f71fd83573d8d8537eb35eac82"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>loadMistakes</b> ()</td></tr>
+<tr class="memdesc:a511c27f71fd83573d8d8537eb35eac82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает список ошибочных слов из файла <br /></td></tr>
+<tr class="memitem:ab9a8cfd566ceef366e4baa37d4404af0" id="r_ab9a8cfd566ceef366e4baa37d4404af0"><td class="memItemLeft" align="right" valign="top"><a id="ab9a8cfd566ceef366e4baa37d4404af0" name="ab9a8cfd566ceef366e4baa37d4404af0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>saveMistakes</b> ()</td></tr>
+<tr class="memdesc:ab9a8cfd566ceef366e4baa37d4404af0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сохраняет список ошибочных слов в файл <br /></td></tr>
+<tr class="memitem:acce93fa1c5aadbdf8f4eaebca9a37546" id="r_acce93fa1c5aadbdf8f4eaebca9a37546"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acce93fa1c5aadbdf8f4eaebca9a37546">getMistakesCount</a> () const</td></tr>
+<tr class="memdesc:acce93fa1c5aadbdf8f4eaebca9a37546"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает количество ошибочных слов  <br /></td></tr>
+<tr class="memitem:a4bac1f87bde93a7854629885440f2ead" id="r_a4bac1f87bde93a7854629885440f2ead"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bac1f87bde93a7854629885440f2ead">hasWords</a> () const</td></tr>
+<tr class="memdesc:a4bac1f87bde93a7854629885440f2ead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, есть ли слова для тренировки  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a177c28ded5a6de3332408ca7fa513995" id="r_a177c28ded5a6de3332408ca7fa513995"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a177c28ded5a6de3332408ca7fa513995">addMistake</a> (const <a class="el" href="struct_word.html">Word</a> &amp;word)</td></tr>
+<tr class="memdesc:a177c28ded5a6de3332408ca7fa513995"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет слово в список ошибок  <br /></td></tr>
+<tr class="memitem:a2d5d66491ee15e831ab711f5d770e085" id="r_a2d5d66491ee15e831ab711f5d770e085"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d5d66491ee15e831ab711f5d770e085">removeMistake</a> (const std::string &amp;ruWord)</td></tr>
+<tr class="memdesc:a2d5d66491ee15e831ab711f5d770e085"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет слово из списка ошибок  <br /></td></tr>
+<tr class="memitem:a1ec79d2347ed60c3e1d018b9aaf2e1b0" id="r_a1ec79d2347ed60c3e1d018b9aaf2e1b0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ec79d2347ed60c3e1d018b9aaf2e1b0">isInMistakes</a> (const std::string &amp;ruWord) const</td></tr>
+<tr class="memdesc:a1ec79d2347ed60c3e1d018b9aaf2e1b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, есть ли слово в списке ошибок  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ad974a6a1741ec42c631d63076c722583" id="r_ad974a6a1741ec42c631d63076c722583"><td class="memItemLeft" align="right" valign="top"><a id="ad974a6a1741ec42c631d63076c722583" name="ad974a6a1741ec42c631d63076c722583"></a>
+<a class="el" href="class_dictionary.html">Dictionary</a>&#160;</td><td class="memItemRight" valign="bottom"><b>dictionary</b></td></tr>
+<tr class="memdesc:ad974a6a1741ec42c631d63076c722583"><td class="mdescLeft">&#160;</td><td class="mdescRight">Основной словарь <br /></td></tr>
+<tr class="memitem:a60c4ee7a77bf98d854cc3326d2f296ae" id="r_a60c4ee7a77bf98d854cc3326d2f296ae"><td class="memItemLeft" align="right" valign="top"><a id="a60c4ee7a77bf98d854cc3326d2f296ae" name="a60c4ee7a77bf98d854cc3326d2f296ae"></a>
+<a class="el" href="class_dictionary.html">Dictionary</a>&#160;</td><td class="memItemRight" valign="bottom"><b>mistakesDictionary</b></td></tr>
+<tr class="memdesc:a60c4ee7a77bf98d854cc3326d2f296ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Словарь ошибочных слов <br /></td></tr>
+<tr class="memitem:a7e4556e65b89a785f156fc9d284c8ac2" id="r_a7e4556e65b89a785f156fc9d284c8ac2"><td class="memItemLeft" align="right" valign="top"><a id="a7e4556e65b89a785f156fc9d284c8ac2" name="a7e4556e65b89a785f156fc9d284c8ac2"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>mistakesFilePath</b></td></tr>
+<tr class="memdesc:a7e4556e65b89a785f156fc9d284c8ac2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Путь к файлу с ошибками <br /></td></tr>
+<tr class="memitem:a8dcf96ac6465001438698fa4d808ef29" id="r_a8dcf96ac6465001438698fa4d808ef29"><td class="memItemLeft" align="right" valign="top"><a id="a8dcf96ac6465001438698fa4d808ef29" name="a8dcf96ac6465001438698fa4d808ef29"></a>
+std::set&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>usedInSession</b></td></tr>
+<tr class="memdesc:a8dcf96ac6465001438698fa4d808ef29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Слова, уже показанные в текущей сессии <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для управления процессом тренировки </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a86a2d2d945a4e1fef554a26c357a560e" name="a86a2d2d945a4e1fef554a26c357a560e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86a2d2d945a4e1fef554a26c357a560e">&#9670;&#160;</a></span>Trainer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Trainer::Trainer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_dictionary.html">Dictionary</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>dictionary</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>mistakesFile</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор тренера </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">dictionary</td><td>Словарь для тренировки </td></tr>
+    <tr><td class="paramname">mistakesFile</td><td>Путь к файлу с ошибочными словами </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a177c28ded5a6de3332408ca7fa513995" name="a177c28ded5a6de3332408ca7fa513995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a177c28ded5a6de3332408ca7fa513995">&#9670;&#160;</a></span>addMistake()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Trainer::addMistake </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_word.html">Word</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>word</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Добавляет слово в список ошибок </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">word</td><td>Слово для добавления </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1e1b7bb77e1ca9139cfc90d309b22368" name="a1e1b7bb77e1ca9139cfc90d309b22368"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e1b7bb77e1ca9139cfc90d309b22368">&#9670;&#160;</a></span>checkAnswer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Trainer::checkAnswer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_word.html">Word</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>word</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>userAnswer</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет ответ пользователя </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">word</td><td>Слово, которое было показано </td></tr>
+    <tr><td class="paramname">userAnswer</td><td>Ответ пользователя </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если ответ правильный, false иначе </dd></dl>
+
+</div>
+</div>
+<a id="acce93fa1c5aadbdf8f4eaebca9a37546" name="acce93fa1c5aadbdf8f4eaebca9a37546"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acce93fa1c5aadbdf8f4eaebca9a37546">&#9670;&#160;</a></span>getMistakesCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Trainer::getMistakesCount </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает количество ошибочных слов </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество слов в списке ошибок </dd></dl>
+
+</div>
+</div>
+<a id="ae233f2f034be3db85e01cf868c81e27e" name="ae233f2f034be3db85e01cf868c81e27e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae233f2f034be3db85e01cf868c81e27e">&#9670;&#160;</a></span>getNextWord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_word.html">Word</a> Trainer::getNextWord </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает следующее слово для тренировки </p>
+<p>Сначала выбирает случайное слово из основного словаря, которое ещё не было показано в текущей сессии. Если все слова из основного словаря уже показаны, берёт слово из списка ошибочных. Слова не повторяются в рамках одной сессии.</p>
+<dl class="section return"><dt>Возвращает</dt><dd>Слово для тренировки </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>если все слова уже были показаны </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4bac1f87bde93a7854629885440f2ead" name="a4bac1f87bde93a7854629885440f2ead"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bac1f87bde93a7854629885440f2ead">&#9670;&#160;</a></span>hasWords()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Trainer::hasWords </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, есть ли слова для тренировки </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true если есть слова, false иначе </dd></dl>
+
+</div>
+</div>
+<a id="a1ec79d2347ed60c3e1d018b9aaf2e1b0" name="a1ec79d2347ed60c3e1d018b9aaf2e1b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ec79d2347ed60c3e1d018b9aaf2e1b0">&#9670;&#160;</a></span>isInMistakes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Trainer::isInMistakes </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>ruWord</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, есть ли слово в списке ошибок </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ruWord</td><td>Русское слово для проверки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если слово в списке ошибок, false иначе </dd></dl>
+
+</div>
+</div>
+<a id="a2d5d66491ee15e831ab711f5d770e085" name="a2d5d66491ee15e831ab711f5d770e085"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d5d66491ee15e831ab711f5d770e085">&#9670;&#160;</a></span>removeMistake()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Trainer::removeMistake </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>ruWord</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Удаляет слово из списка ошибок </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ruWord</td><td>Русское слово для удаления </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>D:/projects/trainer/src/<a class="el" href="_trainer_8h_source.html">Trainer.h</a></li>
+<li>D:/projects/trainer/src/<b>Trainer.cpp</b></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_trainer.html">Trainer</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

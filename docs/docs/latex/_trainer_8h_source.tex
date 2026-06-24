@@ -1,0 +1,41 @@
+\doxysection{Trainer.\+h}
+\hypertarget{_trainer_8h_source}{}\label{_trainer_8h_source}\index{D:/projects/trainer/src/Trainer.h@{D:/projects/trainer/src/Trainer.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}Dictionary.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <set>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_trainer_a86a2d2d945a4e1fef554a26c357a560e}{Trainer}}\ \{}
+\DoxyCodeLine{00012\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{class_trainer_a86a2d2d945a4e1fef554a26c357a560e}{Trainer}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{class_dictionary}{Dictionary}}\&\ \mbox{\hyperlink{class_trainer_ad974a6a1741ec42c631d63076c722583}{dictionary}},\ \textcolor{keyword}{const}\ std::string\&\ mistakesFile);}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00032\ \ \ \ \ \mbox{\hyperlink{struct_word}{Word}}\ \mbox{\hyperlink{class_trainer_ae233f2f034be3db85e01cf868c81e27e}{getNextWord}}();}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_trainer_a1e1b7bb77e1ca9139cfc90d309b22368}{checkAnswer}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_word}{Word}}\&\ word,\ \textcolor{keyword}{const}\ std::string\&\ userAnswer);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_trainer_a511c27f71fd83573d8d8537eb35eac82}{loadMistakes}}();}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_trainer_ab9a8cfd566ceef366e4baa37d4404af0}{saveMistakes}}();}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_trainer_acce93fa1c5aadbdf8f4eaebca9a37546}{getMistakesCount}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_trainer_a4bac1f87bde93a7854629885440f2ead}{hasWords}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00065\ \ \ \ \ \mbox{\hyperlink{class_dictionary}{Dictionary}}\ \mbox{\hyperlink{class_trainer_ad974a6a1741ec42c631d63076c722583}{dictionary}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00066\ \ \ \ \ \mbox{\hyperlink{class_dictionary}{Dictionary}}\ \mbox{\hyperlink{class_trainer_a60c4ee7a77bf98d854cc3326d2f296ae}{mistakesDictionary}};\ \ \ \ \ \ }
+\DoxyCodeLine{00067\ \ \ \ \ std::string\ \mbox{\hyperlink{class_trainer_a7e4556e65b89a785f156fc9d284c8ac2}{mistakesFilePath}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00068\ \ \ \ \ std::set<std::string>\ \mbox{\hyperlink{class_trainer_a8dcf96ac6465001438698fa4d808ef29}{usedInSession}};\ \ }
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_trainer_a177c28ded5a6de3332408ca7fa513995}{addMistake}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_word}{Word}}\&\ word);}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_trainer_a2d5d66491ee15e831ab711f5d770e085}{removeMistake}}(\textcolor{keyword}{const}\ std::string\&\ ruWord);}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_trainer_a1ec79d2347ed60c3e1d018b9aaf2e1b0}{isInMistakes}}(\textcolor{keyword}{const}\ std::string\&\ ruWord)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00088\ \};}
+
+\end{DoxyCode}

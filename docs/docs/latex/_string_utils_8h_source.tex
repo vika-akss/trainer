@@ -1,0 +1,24 @@
+\doxysection{String\+Utils.\+h}
+\hypertarget{_string_utils_8h_source}{}\label{_string_utils_8h_source}\index{D:/projects/trainer/src/StringUtils.h@{D:/projects/trainer/src/StringUtils.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_string_utils}{StringUtils}}\ \{}
+\DoxyCodeLine{00010\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_string_utils_a4d83ccf4a01a638ad5909b21e1e959a8}{isValidCyrillic}}(\textcolor{keyword}{const}\ std::string\&\ text);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{class_string_utils_a9a66b0566bc83dfb431532a27069b185}{calculateEditDistance}}(\textcolor{keyword}{const}\ std::string\&\ s1,\ \textcolor{keyword}{const}\ std::string\&\ s2);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{static}\ std::string\ \mbox{\hyperlink{class_string_utils_a98b5e4dc08724f2cf49405bdf7be38e7}{highlightErrors}}(\textcolor{keyword}{const}\ std::string\&\ expected,\ \textcolor{keyword}{const}\ std::string\&\ actual);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{static}\ std::vector<int>\ \mbox{\hyperlink{class_string_utils_ad3470b002025b743c7365ef60098b9dd}{utf8ToCodepoints}}(\textcolor{keyword}{const}\ std::string\&\ utf8String);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keyword}{static}\ std::string\ \mbox{\hyperlink{class_string_utils_a8a55c8353f38c513224c1ec637820f9e}{codepointsToUtf8}}(\textcolor{keyword}{const}\ std::vector<int>\&\ codepoints);}
+\DoxyCodeLine{00050\ \};}
+
+\end{DoxyCode}

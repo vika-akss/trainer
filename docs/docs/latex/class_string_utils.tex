@@ -1,0 +1,140 @@
+\doxysection{Класс String\+Utils}
+\hypertarget{class_string_utils}{}\label{class_string_utils}\index{StringUtils@{StringUtils}}
+
+
+Класс для работы со строками\+: валидация, сравнение, подсветка ошибок  
+
+
+
+
+{\ttfamily \#include $<$String\+Utils.\+h$>$}
+
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static bool \mbox{\hyperlink{class_string_utils_a4d83ccf4a01a638ad5909b21e1e959a8}{is\+Valid\+Cyrillic}} (const std\+::string \&text)
+\begin{DoxyCompactList}\small\item\em Проверяет, состоит ли строка только из кириллических символов \end{DoxyCompactList}\item 
+static int \mbox{\hyperlink{class_string_utils_a9a66b0566bc83dfb431532a27069b185}{calculate\+Edit\+Distance}} (const std\+::string \&s1, const std\+::string \&s2)
+\begin{DoxyCompactList}\small\item\em Вычисляет расстояние Левенштейна между двумя строками \end{DoxyCompactList}\item 
+static std\+::string \mbox{\hyperlink{class_string_utils_a98b5e4dc08724f2cf49405bdf7be38e7}{highlight\+Errors}} (const std\+::string \&expected, const std\+::string \&actual)
+\begin{DoxyCompactList}\small\item\em Подсвечивает различия между строками с помощью ANSI escape кодов \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::vector$<$ int $>$ \mbox{\hyperlink{class_string_utils_ad3470b002025b743c7365ef60098b9dd}{utf8\+To\+Codepoints}} (const std\+::string \&utf8\+String)
+\begin{DoxyCompactList}\small\item\em Преобразует UTF-\/8 строку в вектор Unicode символов \end{DoxyCompactList}\item 
+static std\+::string \mbox{\hyperlink{class_string_utils_a8a55c8353f38c513224c1ec637820f9e}{codepoints\+To\+Utf8}} (const std\+::vector$<$ int $>$ \&codepoints)
+\begin{DoxyCompactList}\small\item\em Преобразует вектор Unicode символов обратно в UTF-\/8 строку \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для работы со строками\+: валидация, сравнение, подсветка ошибок 
+
+\label{doc-func-members}
+\Hypertarget{class_string_utils_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_string_utils_a9a66b0566bc83dfb431532a27069b185}\index{StringUtils@{StringUtils}!calculateEditDistance@{calculateEditDistance}}
+\index{calculateEditDistance@{calculateEditDistance}!StringUtils@{StringUtils}}
+\doxysubsubsection{\texorpdfstring{calculateEditDistance()}{calculateEditDistance()}}
+{\footnotesize\ttfamily \label{class_string_utils_a9a66b0566bc83dfb431532a27069b185} 
+int String\+Utils\+::calculate\+Edit\+Distance (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s1}{, }\item[{const std\+::string \&}]{s2}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Вычисляет расстояние Левенштейна между двумя строками 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s1} & Первая строка \\
+\hline
+{\em s2} & Вторая строка \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Минимальное количество операций (вставка, удаление, замена) для превращения s1 в s2 
+\end{DoxyReturn}
+\Hypertarget{class_string_utils_a8a55c8353f38c513224c1ec637820f9e}\index{StringUtils@{StringUtils}!codepointsToUtf8@{codepointsToUtf8}}
+\index{codepointsToUtf8@{codepointsToUtf8}!StringUtils@{StringUtils}}
+\doxysubsubsection{\texorpdfstring{codepointsToUtf8()}{codepointsToUtf8()}}
+{\footnotesize\ttfamily \label{class_string_utils_a8a55c8353f38c513224c1ec637820f9e} 
+std\+::string String\+Utils\+::codepoints\+To\+Utf8 (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ int $>$ \&}]{codepoints}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+Преобразует вектор Unicode символов обратно в UTF-\/8 строку 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em codepoints} & Вектор кодов Unicode символов \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Строка в кодировке UTF-\/8 
+\end{DoxyReturn}
+\Hypertarget{class_string_utils_a98b5e4dc08724f2cf49405bdf7be38e7}\index{StringUtils@{StringUtils}!highlightErrors@{highlightErrors}}
+\index{highlightErrors@{highlightErrors}!StringUtils@{StringUtils}}
+\doxysubsubsection{\texorpdfstring{highlightErrors()}{highlightErrors()}}
+{\footnotesize\ttfamily \label{class_string_utils_a98b5e4dc08724f2cf49405bdf7be38e7} 
+std\+::string String\+Utils\+::highlight\+Errors (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{expected}{, }\item[{const std\+::string \&}]{actual}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Подсвечивает различия между строками с помощью ANSI escape кодов 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em expected} & Ожидаемая строка (правильный ответ) \\
+\hline
+{\em actual} & Введённая пользователем строка \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Строка с ANSI escape кодами для подсветки ошибок красным цветом 
+\end{DoxyReturn}
+\Hypertarget{class_string_utils_a4d83ccf4a01a638ad5909b21e1e959a8}\index{StringUtils@{StringUtils}!isValidCyrillic@{isValidCyrillic}}
+\index{isValidCyrillic@{isValidCyrillic}!StringUtils@{StringUtils}}
+\doxysubsubsection{\texorpdfstring{isValidCyrillic()}{isValidCyrillic()}}
+{\footnotesize\ttfamily \label{class_string_utils_a4d83ccf4a01a638ad5909b21e1e959a8} 
+bool String\+Utils\+::is\+Valid\+Cyrillic (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{text}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Проверяет, состоит ли строка только из кириллических символов 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em text} & Проверяемая строка в кодировке UTF-\/8 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если строка содержит только кириллицу и пробелы, false иначе 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::invalid\+\_\+argument} & если строка пустая \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_string_utils_ad3470b002025b743c7365ef60098b9dd}\index{StringUtils@{StringUtils}!utf8ToCodepoints@{utf8ToCodepoints}}
+\index{utf8ToCodepoints@{utf8ToCodepoints}!StringUtils@{StringUtils}}
+\doxysubsubsection{\texorpdfstring{utf8ToCodepoints()}{utf8ToCodepoints()}}
+{\footnotesize\ttfamily \label{class_string_utils_ad3470b002025b743c7365ef60098b9dd} 
+std\+::vector$<$ int $>$ String\+Utils\+::utf8\+To\+Codepoints (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{utf8\+String}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+Преобразует UTF-\/8 строку в вектор Unicode символов 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em utf8\+String} & Строка в кодировке UTF-\/8 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вектор кодов Unicode символов 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/projects/trainer/src/String\+Utils.\+h\item 
+D\+:/projects/trainer/src/String\+Utils.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,204 @@
+\doxysection{Класс Trainer}
+\hypertarget{class_trainer}{}\label{class_trainer}\index{Trainer@{Trainer}}
+
+
+Класс для управления процессом тренировки  
+
+
+
+
+{\ttfamily \#include $<$Trainer.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_trainer_a86a2d2d945a4e1fef554a26c357a560e}{Trainer}} (const \mbox{\hyperlink{class_dictionary}{Dictionary}} \&\mbox{\hyperlink{class_trainer_ad974a6a1741ec42c631d63076c722583}{dictionary}}, const std\+::string \&mistakes\+File)
+\begin{DoxyCompactList}\small\item\em Конструктор тренера \end{DoxyCompactList}\item 
+\mbox{\hyperlink{struct_word}{Word}} \mbox{\hyperlink{class_trainer_ae233f2f034be3db85e01cf868c81e27e}{get\+Next\+Word}} ()
+\begin{DoxyCompactList}\small\item\em Получает следующее слово для тренировки \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_trainer_a1e1b7bb77e1ca9139cfc90d309b22368}{check\+Answer}} (const \mbox{\hyperlink{struct_word}{Word}} \&word, const std\+::string \&user\+Answer)
+\begin{DoxyCompactList}\small\item\em Проверяет ответ пользователя \end{DoxyCompactList}\item 
+\Hypertarget{class_trainer_a511c27f71fd83573d8d8537eb35eac82}\label{class_trainer_a511c27f71fd83573d8d8537eb35eac82} 
+void {\bfseries load\+Mistakes} ()
+\begin{DoxyCompactList}\small\item\em Загружает список ошибочных слов из файла \end{DoxyCompactList}\item 
+\Hypertarget{class_trainer_ab9a8cfd566ceef366e4baa37d4404af0}\label{class_trainer_ab9a8cfd566ceef366e4baa37d4404af0} 
+void {\bfseries save\+Mistakes} ()
+\begin{DoxyCompactList}\small\item\em Сохраняет список ошибочных слов в файл \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{class_trainer_acce93fa1c5aadbdf8f4eaebca9a37546}{get\+Mistakes\+Count}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество ошибочных слов \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_trainer_a4bac1f87bde93a7854629885440f2ead}{has\+Words}} () const
+\begin{DoxyCompactList}\small\item\em Проверяет, есть ли слова для тренировки \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_trainer_a177c28ded5a6de3332408ca7fa513995}{add\+Mistake}} (const \mbox{\hyperlink{struct_word}{Word}} \&word)
+\begin{DoxyCompactList}\small\item\em Добавляет слово в список ошибок \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_trainer_a2d5d66491ee15e831ab711f5d770e085}{remove\+Mistake}} (const std\+::string \&ru\+Word)
+\begin{DoxyCompactList}\small\item\em Удаляет слово из списка ошибок \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_trainer_a1ec79d2347ed60c3e1d018b9aaf2e1b0}{is\+In\+Mistakes}} (const std\+::string \&ru\+Word) const
+\begin{DoxyCompactList}\small\item\em Проверяет, есть ли слово в списке ошибок \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_trainer_ad974a6a1741ec42c631d63076c722583}\label{class_trainer_ad974a6a1741ec42c631d63076c722583} 
+\mbox{\hyperlink{class_dictionary}{Dictionary}} {\bfseries dictionary}
+\begin{DoxyCompactList}\small\item\em Основной словарь \end{DoxyCompactList}\item 
+\Hypertarget{class_trainer_a60c4ee7a77bf98d854cc3326d2f296ae}\label{class_trainer_a60c4ee7a77bf98d854cc3326d2f296ae} 
+\mbox{\hyperlink{class_dictionary}{Dictionary}} {\bfseries mistakes\+Dictionary}
+\begin{DoxyCompactList}\small\item\em Словарь ошибочных слов \end{DoxyCompactList}\item 
+\Hypertarget{class_trainer_a7e4556e65b89a785f156fc9d284c8ac2}\label{class_trainer_a7e4556e65b89a785f156fc9d284c8ac2} 
+std\+::string {\bfseries mistakes\+File\+Path}
+\begin{DoxyCompactList}\small\item\em Путь к файлу с ошибками \end{DoxyCompactList}\item 
+\Hypertarget{class_trainer_a8dcf96ac6465001438698fa4d808ef29}\label{class_trainer_a8dcf96ac6465001438698fa4d808ef29} 
+std\+::set$<$ std\+::string $>$ {\bfseries used\+In\+Session}
+\begin{DoxyCompactList}\small\item\em Слова, уже показанные в текущей сессии \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для управления процессом тренировки 
+
+\label{doc-constructors}
+\Hypertarget{class_trainer_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_trainer_a86a2d2d945a4e1fef554a26c357a560e}\index{Trainer@{Trainer}!Trainer@{Trainer}}
+\index{Trainer@{Trainer}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{Trainer()}{Trainer()}}
+{\footnotesize\ttfamily \label{class_trainer_a86a2d2d945a4e1fef554a26c357a560e} 
+Trainer\+::\+Trainer (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_dictionary}{Dictionary}} \&}]{dictionary}{, }\item[{const std\+::string \&}]{mistakes\+File}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор тренера 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em dictionary} & Словарь для тренировки \\
+\hline
+{\em mistakes\+File} & Путь к файлу с ошибочными словами \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_trainer_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_trainer_a177c28ded5a6de3332408ca7fa513995}\index{Trainer@{Trainer}!addMistake@{addMistake}}
+\index{addMistake@{addMistake}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{addMistake()}{addMistake()}}
+{\footnotesize\ttfamily \label{class_trainer_a177c28ded5a6de3332408ca7fa513995} 
+void Trainer\+::add\+Mistake (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_word}{Word}} \&}]{word}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Добавляет слово в список ошибок 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em word} & Слово для добавления \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_trainer_a1e1b7bb77e1ca9139cfc90d309b22368}\index{Trainer@{Trainer}!checkAnswer@{checkAnswer}}
+\index{checkAnswer@{checkAnswer}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{checkAnswer()}{checkAnswer()}}
+{\footnotesize\ttfamily \label{class_trainer_a1e1b7bb77e1ca9139cfc90d309b22368} 
+bool Trainer\+::check\+Answer (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_word}{Word}} \&}]{word}{, }\item[{const std\+::string \&}]{user\+Answer}{}\end{DoxyParamCaption})}
+
+
+
+Проверяет ответ пользователя 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em word} & Слово, которое было показано \\
+\hline
+{\em user\+Answer} & Ответ пользователя \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если ответ правильный, false иначе 
+\end{DoxyReturn}
+\Hypertarget{class_trainer_acce93fa1c5aadbdf8f4eaebca9a37546}\index{Trainer@{Trainer}!getMistakesCount@{getMistakesCount}}
+\index{getMistakesCount@{getMistakesCount}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{getMistakesCount()}{getMistakesCount()}}
+{\footnotesize\ttfamily \label{class_trainer_acce93fa1c5aadbdf8f4eaebca9a37546} 
+size\+\_\+t Trainer\+::get\+Mistakes\+Count (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Получает количество ошибочных слов 
+
+\begin{DoxyReturn}{Возвращает}
+Количество слов в списке ошибок 
+\end{DoxyReturn}
+\Hypertarget{class_trainer_ae233f2f034be3db85e01cf868c81e27e}\index{Trainer@{Trainer}!getNextWord@{getNextWord}}
+\index{getNextWord@{getNextWord}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{getNextWord()}{getNextWord()}}
+{\footnotesize\ttfamily \label{class_trainer_ae233f2f034be3db85e01cf868c81e27e} 
+\mbox{\hyperlink{struct_word}{Word}} Trainer\+::get\+Next\+Word (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Получает следующее слово для тренировки 
+
+Сначала выбирает случайное слово из основного словаря, которое ещё не было показано в текущей сессии. Если все слова из основного словаря уже показаны, берёт слово из списка ошибочных. Слова не повторяются в рамках одной сессии.
+
+\begin{DoxyReturn}{Возвращает}
+Слово для тренировки 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & если все слова уже были показаны \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_trainer_a4bac1f87bde93a7854629885440f2ead}\index{Trainer@{Trainer}!hasWords@{hasWords}}
+\index{hasWords@{hasWords}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{hasWords()}{hasWords()}}
+{\footnotesize\ttfamily \label{class_trainer_a4bac1f87bde93a7854629885440f2ead} 
+bool Trainer\+::has\+Words (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Проверяет, есть ли слова для тренировки 
+
+\begin{DoxyReturn}{Возвращает}
+true если есть слова, false иначе 
+\end{DoxyReturn}
+\Hypertarget{class_trainer_a1ec79d2347ed60c3e1d018b9aaf2e1b0}\index{Trainer@{Trainer}!isInMistakes@{isInMistakes}}
+\index{isInMistakes@{isInMistakes}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{isInMistakes()}{isInMistakes()}}
+{\footnotesize\ttfamily \label{class_trainer_a1ec79d2347ed60c3e1d018b9aaf2e1b0} 
+bool Trainer\+::is\+In\+Mistakes (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{ru\+Word}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверяет, есть ли слово в списке ошибок 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em ru\+Word} & Русское слово для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если слово в списке ошибок, false иначе 
+\end{DoxyReturn}
+\Hypertarget{class_trainer_a2d5d66491ee15e831ab711f5d770e085}\index{Trainer@{Trainer}!removeMistake@{removeMistake}}
+\index{removeMistake@{removeMistake}!Trainer@{Trainer}}
+\doxysubsubsection{\texorpdfstring{removeMistake()}{removeMistake()}}
+{\footnotesize\ttfamily \label{class_trainer_a2d5d66491ee15e831ab711f5d770e085} 
+void Trainer\+::remove\+Mistake (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{ru\+Word}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Удаляет слово из списка ошибок 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em ru\+Word} & Русское слово для удаления \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/projects/trainer/src/Trainer.\+h\item 
+D\+:/projects/trainer/src/Trainer.\+cpp\end{DoxyCompactItemize}

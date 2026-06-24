@@ -1,0 +1,132 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trainer: Исходный файл D:/projects/trainer/src/StringUtils.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Trainer
+   </div>
+   <div id="projectbrief">Тренажер английских слов</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_string_utils_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">StringUtils.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span></div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="class_string_utils.html">    9</a></span><span class="keyword">class </span><a class="code hl_class" href="class_string_utils.html">StringUtils</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_string_utils.html#a4d83ccf4a01a638ad5909b21e1e959a8">isValidCyrillic</a>(<span class="keyword">const</span> std::string&amp; text);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_string_utils.html#a9a66b0566bc83dfb431532a27069b185">calculateEditDistance</a>(<span class="keyword">const</span> std::string&amp; s1, <span class="keyword">const</span> std::string&amp; s2);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">static</span> std::string <a class="code hl_function" href="class_string_utils.html#a98b5e4dc08724f2cf49405bdf7be38e7">highlightErrors</a>(<span class="keyword">const</span> std::string&amp; expected, <span class="keyword">const</span> std::string&amp; actual);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">static</span> std::vector&lt;int&gt; <a class="code hl_function" href="class_string_utils.html#ad3470b002025b743c7365ef60098b9dd">utf8ToCodepoints</a>(<span class="keyword">const</span> std::string&amp; utf8String);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">static</span> std::string <a class="code hl_function" href="class_string_utils.html#a8a55c8353f38c513224c1ec637820f9e">codepointsToUtf8</a>(<span class="keyword">const</span> std::vector&lt;int&gt;&amp; codepoints);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>};</div>
+</div>
+<div class="ttc" id="aclass_string_utils_html"><div class="ttname"><a href="class_string_utils.html">StringUtils</a></div><div class="ttdoc">Класс для работы со строками: валидация, сравнение, подсветка ошибок</div><div class="ttdef"><b>Определения</b> StringUtils.h:9</div></div>
+<div class="ttc" id="aclass_string_utils_html_a4d83ccf4a01a638ad5909b21e1e959a8"><div class="ttname"><a href="class_string_utils.html#a4d83ccf4a01a638ad5909b21e1e959a8">StringUtils::isValidCyrillic</a></div><div class="ttdeci">static bool isValidCyrillic(const std::string &amp;text)</div><div class="ttdoc">Проверяет, состоит ли строка только из кириллических символов</div><div class="ttdef"><b>Определения</b> StringUtils.cpp:10</div></div>
+<div class="ttc" id="aclass_string_utils_html_a8a55c8353f38c513224c1ec637820f9e"><div class="ttname"><a href="class_string_utils.html#a8a55c8353f38c513224c1ec637820f9e">StringUtils::codepointsToUtf8</a></div><div class="ttdeci">static std::string codepointsToUtf8(const std::vector&lt; int &gt; &amp;codepoints)</div><div class="ttdoc">Преобразует вектор Unicode символов обратно в UTF-8 строку</div><div class="ttdef"><b>Определения</b> StringUtils.cpp:229</div></div>
+<div class="ttc" id="aclass_string_utils_html_a98b5e4dc08724f2cf49405bdf7be38e7"><div class="ttname"><a href="class_string_utils.html#a98b5e4dc08724f2cf49405bdf7be38e7">StringUtils::highlightErrors</a></div><div class="ttdeci">static std::string highlightErrors(const std::string &amp;expected, const std::string &amp;actual)</div><div class="ttdoc">Подсвечивает различия между строками с помощью ANSI escape кодов</div><div class="ttdef"><b>Определения</b> StringUtils.cpp:80</div></div>
+<div class="ttc" id="aclass_string_utils_html_a9a66b0566bc83dfb431532a27069b185"><div class="ttname"><a href="class_string_utils.html#a9a66b0566bc83dfb431532a27069b185">StringUtils::calculateEditDistance</a></div><div class="ttdeci">static int calculateEditDistance(const std::string &amp;s1, const std::string &amp;s2)</div><div class="ttdoc">Вычисляет расстояние Левенштейна между двумя строками</div><div class="ttdef"><b>Определения</b> StringUtils.cpp:39</div></div>
+<div class="ttc" id="aclass_string_utils_html_ad3470b002025b743c7365ef60098b9dd"><div class="ttname"><a href="class_string_utils.html#ad3470b002025b743c7365ef60098b9dd">StringUtils::utf8ToCodepoints</a></div><div class="ttdeci">static std::vector&lt; int &gt; utf8ToCodepoints(const std::string &amp;utf8String)</div><div class="ttdoc">Преобразует UTF-8 строку в вектор Unicode символов</div><div class="ttdef"><b>Определения</b> StringUtils.cpp:185</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>src</b></li><li class="navelem"><b>StringUtils.h</b></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

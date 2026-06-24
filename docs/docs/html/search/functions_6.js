@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['removemistake_0',['removeMistake',['../class_trainer.html#a2d5d66491ee15e831ab711f5d770e085',1,'Trainer']]],
+  ['removeword_1',['removeWord',['../class_dictionary.html#a7933028a974e4277fd56e25c5cb5c23c',1,'Dictionary']]]
+];

@@ -1,0 +1,361 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trainer: Класс Dictionary</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Trainer
+   </div>
+   <div id="projectbrief">Тренажер английских слов</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_dictionary.html','','class_dictionary-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Dictionary</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для хранения и управления словарём слов  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_dictionary_8h_source.html">Dictionary.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a69a2ef06086d5928b5b3ea95dd6d88a2" id="r_a69a2ef06086d5928b5b3ea95dd6d88a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69a2ef06086d5928b5b3ea95dd6d88a2">addWord</a> (const <a class="el" href="struct_word.html">Word</a> &amp;word)</td></tr>
+<tr class="memdesc:a69a2ef06086d5928b5b3ea95dd6d88a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Добавляет слово в словарь  <br /></td></tr>
+<tr class="memitem:a7933028a974e4277fd56e25c5cb5c23c" id="r_a7933028a974e4277fd56e25c5cb5c23c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7933028a974e4277fd56e25c5cb5c23c">removeWord</a> (const std::string &amp;ruWord)</td></tr>
+<tr class="memdesc:a7933028a974e4277fd56e25c5cb5c23c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Удаляет слово из словаря по русскому слову  <br /></td></tr>
+<tr class="memitem:a80de51f2977956d641805ad429ab7fda" id="r_a80de51f2977956d641805ad429ab7fda"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_word.html">Word</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80de51f2977956d641805ad429ab7fda">getWords</a> () const</td></tr>
+<tr class="memdesc:a80de51f2977956d641805ad429ab7fda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает все слова из словаря  <br /></td></tr>
+<tr class="memitem:a3eed89d68b246434a05525095307ebe4" id="r_a3eed89d68b246434a05525095307ebe4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_word.html">Word</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3eed89d68b246434a05525095307ebe4">getRandomWord</a> () const</td></tr>
+<tr class="memdesc:a3eed89d68b246434a05525095307ebe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает случайное слово из словаря  <br /></td></tr>
+<tr class="memitem:a0e96a6e4a03bdc2151f6c2cf4c502be7" id="r_a0e96a6e4a03bdc2151f6c2cf4c502be7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e96a6e4a03bdc2151f6c2cf4c502be7">isEmpty</a> () const</td></tr>
+<tr class="memdesc:a0e96a6e4a03bdc2151f6c2cf4c502be7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, пуст ли словарь  <br /></td></tr>
+<tr class="memitem:a246e6323f6ac0fa909eae5ffafd92638" id="r_a246e6323f6ac0fa909eae5ffafd92638"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a246e6323f6ac0fa909eae5ffafd92638">size</a> () const</td></tr>
+<tr class="memdesc:a246e6323f6ac0fa909eae5ffafd92638"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает количество слов в словаре  <br /></td></tr>
+<tr class="memitem:a3ab3f3fa9d05f64db2e2b4cd8ef181e4" id="r_a3ab3f3fa9d05f64db2e2b4cd8ef181e4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ab3f3fa9d05f64db2e2b4cd8ef181e4">validate</a> () const</td></tr>
+<tr class="memdesc:a3ab3f3fa9d05f64db2e2b4cd8ef181e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Валидирует все слова в словаре  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Закрытые члены</h2></td></tr>
+<tr class="memitem:a91f3ef9b25e2bfac02b14480eac64e86" id="r_a91f3ef9b25e2bfac02b14480eac64e86"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91f3ef9b25e2bfac02b14480eac64e86">wordExists</a> (const std::string &amp;ruWord) const</td></tr>
+<tr class="memdesc:a91f3ef9b25e2bfac02b14480eac64e86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, существует ли слово в словаре  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:acadde58743154fa5b9941d019567a73a" id="r_acadde58743154fa5b9941d019567a73a"><td class="memItemLeft" align="right" valign="top"><a id="acadde58743154fa5b9941d019567a73a" name="acadde58743154fa5b9941d019567a73a"></a>
+std::vector&lt; <a class="el" href="struct_word.html">Word</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>words</b></td></tr>
+<tr class="memdesc:acadde58743154fa5b9941d019567a73a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вектор слов в словаре <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для хранения и управления словарём слов </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a69a2ef06086d5928b5b3ea95dd6d88a2" name="a69a2ef06086d5928b5b3ea95dd6d88a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69a2ef06086d5928b5b3ea95dd6d88a2">&#9670;&#160;</a></span>addWord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dictionary::addWord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_word.html">Word</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>word</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Добавляет слово в словарь </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">word</td><td>Слово для добавления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>если слово уже существует или невалидно </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3eed89d68b246434a05525095307ebe4" name="a3eed89d68b246434a05525095307ebe4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3eed89d68b246434a05525095307ebe4">&#9670;&#160;</a></span>getRandomWord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_word.html">Word</a> Dictionary::getRandomWord </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает случайное слово из словаря </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Случайное слово </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>если словарь пуст </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a80de51f2977956d641805ad429ab7fda" name="a80de51f2977956d641805ad429ab7fda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80de51f2977956d641805ad429ab7fda">&#9670;&#160;</a></span>getWords()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="struct_word.html">Word</a> &gt; Dictionary::getWords </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает все слова из словаря </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Вектор всех слов в словаре </dd></dl>
+
+</div>
+</div>
+<a id="a0e96a6e4a03bdc2151f6c2cf4c502be7" name="a0e96a6e4a03bdc2151f6c2cf4c502be7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e96a6e4a03bdc2151f6c2cf4c502be7">&#9670;&#160;</a></span>isEmpty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dictionary::isEmpty </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет, пуст ли словарь </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true если словарь пуст, false иначе </dd></dl>
+
+</div>
+</div>
+<a id="a7933028a974e4277fd56e25c5cb5c23c" name="a7933028a974e4277fd56e25c5cb5c23c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7933028a974e4277fd56e25c5cb5c23c">&#9670;&#160;</a></span>removeWord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dictionary::removeWord </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>ruWord</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Удаляет слово из словаря по русскому слову </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ruWord</td><td>Русское слово для удаления </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>если слово не найдено </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a246e6323f6ac0fa909eae5ffafd92638" name="a246e6323f6ac0fa909eae5ffafd92638"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a246e6323f6ac0fa909eae5ffafd92638">&#9670;&#160;</a></span>size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t Dictionary::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает количество слов в словаре </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество слов </dd></dl>
+
+</div>
+</div>
+<a id="a3ab3f3fa9d05f64db2e2b4cd8ef181e4" name="a3ab3f3fa9d05f64db2e2b4cd8ef181e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ab3f3fa9d05f64db2e2b4cd8ef181e4">&#9670;&#160;</a></span>validate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dictionary::validate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Валидирует все слова в словаре </p>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::invalid_argument</td><td>если найдено невалидное слово </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a91f3ef9b25e2bfac02b14480eac64e86" name="a91f3ef9b25e2bfac02b14480eac64e86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91f3ef9b25e2bfac02b14480eac64e86">&#9670;&#160;</a></span>wordExists()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dictionary::wordExists </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>ruWord</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, существует ли слово в словаре </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">ruWord</td><td>Русское слово для проверки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если слово существует, false иначе </dd></dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>D:/projects/trainer/src/<a class="el" href="_dictionary_8h_source.html">Dictionary.h</a></li>
+<li>D:/projects/trainer/src/<b>Dictionary.cpp</b></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_dictionary.html">Dictionary</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

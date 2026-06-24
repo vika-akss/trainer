@@ -1,0 +1,77 @@
+\doxysection{Класс Dictionary\+Manager}
+\hypertarget{class_dictionary_manager}{}\label{class_dictionary_manager}\index{DictionaryManager@{DictionaryManager}}
+
+
+Класс для загрузки и сохранения словарей в JSON файлы  
+
+
+
+
+{\ttfamily \#include $<$Dictionary\+Manager.\+h$>$}
+
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{class_dictionary}{Dictionary}} \mbox{\hyperlink{class_dictionary_manager_a0c2832a1952f574bac4a6e13a6d654f6}{load\+From\+File}} (const std\+::string \&file\+Path)
+\begin{DoxyCompactList}\small\item\em Загружает словарь из JSON файла \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_dictionary_manager_a4cd5f020f07fc216469b5394435d921e}{save\+To\+File}} (const \mbox{\hyperlink{class_dictionary}{Dictionary}} \&dictionary, const std\+::string \&file\+Path)
+\begin{DoxyCompactList}\small\item\em Сохраняет словарь в JSON файл \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для загрузки и сохранения словарей в JSON файлы 
+
+\label{doc-func-members}
+\Hypertarget{class_dictionary_manager_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_dictionary_manager_a0c2832a1952f574bac4a6e13a6d654f6}\index{DictionaryManager@{DictionaryManager}!loadFromFile@{loadFromFile}}
+\index{loadFromFile@{loadFromFile}!DictionaryManager@{DictionaryManager}}
+\doxysubsubsection{\texorpdfstring{loadFromFile()}{loadFromFile()}}
+{\footnotesize\ttfamily \label{class_dictionary_manager_a0c2832a1952f574bac4a6e13a6d654f6} 
+\mbox{\hyperlink{class_dictionary}{Dictionary}} Dictionary\+Manager\+::load\+From\+File (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Path}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Загружает словарь из JSON файла 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em file\+Path} & Путь к JSON файлу \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Загруженный словарь 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & если файл не найден или невалиден \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_dictionary_manager_a4cd5f020f07fc216469b5394435d921e}\index{DictionaryManager@{DictionaryManager}!saveToFile@{saveToFile}}
+\index{saveToFile@{saveToFile}!DictionaryManager@{DictionaryManager}}
+\doxysubsubsection{\texorpdfstring{saveToFile()}{saveToFile()}}
+{\footnotesize\ttfamily \label{class_dictionary_manager_a4cd5f020f07fc216469b5394435d921e} 
+void Dictionary\+Manager\+::save\+To\+File (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{class_dictionary}{Dictionary}} \&}]{dictionary}{, }\item[{const std\+::string \&}]{file\+Path}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Сохраняет словарь в JSON файл 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em dictionary} & Словарь для сохранения \\
+\hline
+{\em file\+Path} & Путь к JSON файлу \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & если не удалось записать файл \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/projects/trainer/src/Dictionary\+Manager.\+h\item 
+D\+:/projects/trainer/src/Dictionary\+Manager.\+cpp\end{DoxyCompactItemize}

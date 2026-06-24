@@ -1,0 +1,155 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Trainer: Исходный файл D:/projects/trainer/src/Dictionary.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Trainer
+   </div>
+   <div id="projectbrief">Тренажер английских слов</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_dictionary_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Dictionary.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="struct_word.html">   10</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_word.html">Word</a> {</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="struct_word.html#a9b2091c9f1990b85ba1d7bb89fcaf6a5">   11</a></span>    std::string <a class="code hl_variable" href="struct_word.html#a9b2091c9f1990b85ba1d7bb89fcaf6a5">ru</a>;              </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="struct_word.html#a06439491757217111b676bfd2b8bd563">   12</a></span>    std::vector&lt;std::string&gt; <a class="code hl_variable" href="struct_word.html#a06439491757217111b676bfd2b8bd563">en</a>; </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>};</div>
+</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_dictionary.html">   18</a></span><span class="keyword">class </span><a class="code hl_class" href="class_dictionary.html">Dictionary</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_dictionary.html#a69a2ef06086d5928b5b3ea95dd6d88a2">addWord</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_word.html">Word</a>&amp; word);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_dictionary.html#a7933028a974e4277fd56e25c5cb5c23c">removeWord</a>(<span class="keyword">const</span> std::string&amp; ruWord);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    std::vector&lt;Word&gt; <a class="code hl_function" href="class_dictionary.html#a80de51f2977956d641805ad429ab7fda">getWords</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_struct" href="struct_word.html">Word</a> <a class="code hl_function" href="class_dictionary.html#a3eed89d68b246434a05525095307ebe4">getRandomWord</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_dictionary.html#a0e96a6e4a03bdc2151f6c2cf4c502be7">isEmpty</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">size_t</span> <a class="code hl_function" href="class_dictionary.html#a246e6323f6ac0fa909eae5ffafd92638">size</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_dictionary.html#a3ab3f3fa9d05f64db2e2b4cd8ef181e4">validate</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_dictionary.html#acadde58743154fa5b9941d019567a73a">   66</a></span>    std::vector&lt;Word&gt; <a class="code hl_variable" href="class_dictionary.html#acadde58743154fa5b9941d019567a73a">words</a>; </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_dictionary.html#a91f3ef9b25e2bfac02b14480eac64e86">wordExists</a>(<span class="keyword">const</span> std::string&amp; ruWord) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>};</div>
+</div>
+<div class="ttc" id="aclass_dictionary_html"><div class="ttname"><a href="class_dictionary.html">Dictionary</a></div><div class="ttdoc">Класс для хранения и управления словарём слов</div><div class="ttdef"><b>Определения</b> Dictionary.h:18</div></div>
+<div class="ttc" id="aclass_dictionary_html_a0e96a6e4a03bdc2151f6c2cf4c502be7"><div class="ttname"><a href="class_dictionary.html#a0e96a6e4a03bdc2151f6c2cf4c502be7">Dictionary::isEmpty</a></div><div class="ttdeci">bool isEmpty() const</div><div class="ttdoc">Проверяет, пуст ли словарь</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:60</div></div>
+<div class="ttc" id="aclass_dictionary_html_a246e6323f6ac0fa909eae5ffafd92638"><div class="ttname"><a href="class_dictionary.html#a246e6323f6ac0fa909eae5ffafd92638">Dictionary::size</a></div><div class="ttdeci">size_t size() const</div><div class="ttdoc">Получает количество слов в словаре</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:64</div></div>
+<div class="ttc" id="aclass_dictionary_html_a3ab3f3fa9d05f64db2e2b4cd8ef181e4"><div class="ttname"><a href="class_dictionary.html#a3ab3f3fa9d05f64db2e2b4cd8ef181e4">Dictionary::validate</a></div><div class="ttdeci">void validate() const</div><div class="ttdoc">Валидирует все слова в словаре</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:68</div></div>
+<div class="ttc" id="aclass_dictionary_html_a3eed89d68b246434a05525095307ebe4"><div class="ttname"><a href="class_dictionary.html#a3eed89d68b246434a05525095307ebe4">Dictionary::getRandomWord</a></div><div class="ttdeci">Word getRandomWord() const</div><div class="ttdoc">Получает случайное слово из словаря</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:46</div></div>
+<div class="ttc" id="aclass_dictionary_html_a69a2ef06086d5928b5b3ea95dd6d88a2"><div class="ttname"><a href="class_dictionary.html#a69a2ef06086d5928b5b3ea95dd6d88a2">Dictionary::addWord</a></div><div class="ttdeci">void addWord(const Word &amp;word)</div><div class="ttdoc">Добавляет слово в словарь</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:7</div></div>
+<div class="ttc" id="aclass_dictionary_html_a7933028a974e4277fd56e25c5cb5c23c"><div class="ttname"><a href="class_dictionary.html#a7933028a974e4277fd56e25c5cb5c23c">Dictionary::removeWord</a></div><div class="ttdeci">void removeWord(const std::string &amp;ruWord)</div><div class="ttdoc">Удаляет слово из словаря по русскому слову</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:31</div></div>
+<div class="ttc" id="aclass_dictionary_html_a80de51f2977956d641805ad429ab7fda"><div class="ttname"><a href="class_dictionary.html#a80de51f2977956d641805ad429ab7fda">Dictionary::getWords</a></div><div class="ttdeci">std::vector&lt; Word &gt; getWords() const</div><div class="ttdoc">Получает все слова из словаря</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:42</div></div>
+<div class="ttc" id="aclass_dictionary_html_a91f3ef9b25e2bfac02b14480eac64e86"><div class="ttname"><a href="class_dictionary.html#a91f3ef9b25e2bfac02b14480eac64e86">Dictionary::wordExists</a></div><div class="ttdeci">bool wordExists(const std::string &amp;ruWord) const</div><div class="ttdoc">Проверяет, существует ли слово в словаре</div><div class="ttdef"><b>Определения</b> Dictionary.cpp:84</div></div>
+<div class="ttc" id="aclass_dictionary_html_acadde58743154fa5b9941d019567a73a"><div class="ttname"><a href="class_dictionary.html#acadde58743154fa5b9941d019567a73a">Dictionary::words</a></div><div class="ttdeci">std::vector&lt; Word &gt; words</div><div class="ttdoc">Вектор слов в словаре</div><div class="ttdef"><b>Определения</b> Dictionary.h:66</div></div>
+<div class="ttc" id="astruct_word_html"><div class="ttname"><a href="struct_word.html">Word</a></div><div class="ttdoc">Структура для хранения одного слова с переводами</div><div class="ttdef"><b>Определения</b> Dictionary.h:10</div></div>
+<div class="ttc" id="astruct_word_html_a06439491757217111b676bfd2b8bd563"><div class="ttname"><a href="struct_word.html#a06439491757217111b676bfd2b8bd563">Word::en</a></div><div class="ttdeci">std::vector&lt; std::string &gt; en</div><div class="ttdoc">Список английских переводов</div><div class="ttdef"><b>Определения</b> Dictionary.h:12</div></div>
+<div class="ttc" id="astruct_word_html_a9b2091c9f1990b85ba1d7bb89fcaf6a5"><div class="ttname"><a href="struct_word.html#a9b2091c9f1990b85ba1d7bb89fcaf6a5">Word::ru</a></div><div class="ttdeci">std::string ru</div><div class="ttdoc">Русское слово (должно быть кириллицей).</div><div class="ttdef"><b>Определения</b> Dictionary.h:11</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>src</b></li><li class="navelem"><b>Dictionary.h</b></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

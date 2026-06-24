@@ -1,0 +1,183 @@
+\doxysection{Класс Dictionary}
+\hypertarget{class_dictionary}{}\label{class_dictionary}\index{Dictionary@{Dictionary}}
+
+
+Класс для хранения и управления словарём слов  
+
+
+
+
+{\ttfamily \#include $<$Dictionary.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_dictionary_a69a2ef06086d5928b5b3ea95dd6d88a2}{add\+Word}} (const \mbox{\hyperlink{struct_word}{Word}} \&word)
+\begin{DoxyCompactList}\small\item\em Добавляет слово в словарь \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_dictionary_a7933028a974e4277fd56e25c5cb5c23c}{remove\+Word}} (const std\+::string \&ru\+Word)
+\begin{DoxyCompactList}\small\item\em Удаляет слово из словаря по русскому слову \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{struct_word}{Word}} $>$ \mbox{\hyperlink{class_dictionary_a80de51f2977956d641805ad429ab7fda}{get\+Words}} () const
+\begin{DoxyCompactList}\small\item\em Получает все слова из словаря \end{DoxyCompactList}\item 
+\mbox{\hyperlink{struct_word}{Word}} \mbox{\hyperlink{class_dictionary_a3eed89d68b246434a05525095307ebe4}{get\+Random\+Word}} () const
+\begin{DoxyCompactList}\small\item\em Получает случайное слово из словаря \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_dictionary_a0e96a6e4a03bdc2151f6c2cf4c502be7}{is\+Empty}} () const
+\begin{DoxyCompactList}\small\item\em Проверяет, пуст ли словарь \end{DoxyCompactList}\item 
+size\+\_\+t \mbox{\hyperlink{class_dictionary_a246e6323f6ac0fa909eae5ffafd92638}{size}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество слов в словаре \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_dictionary_a3ab3f3fa9d05f64db2e2b4cd8ef181e4}{validate}} () const
+\begin{DoxyCompactList}\small\item\em Валидирует все слова в словаре \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{class_dictionary_a91f3ef9b25e2bfac02b14480eac64e86}{word\+Exists}} (const std\+::string \&ru\+Word) const
+\begin{DoxyCompactList}\small\item\em Проверяет, существует ли слово в словаре \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_dictionary_acadde58743154fa5b9941d019567a73a}\label{class_dictionary_acadde58743154fa5b9941d019567a73a} 
+std\+::vector$<$ \mbox{\hyperlink{struct_word}{Word}} $>$ {\bfseries words}
+\begin{DoxyCompactList}\small\item\em Вектор слов в словаре \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для хранения и управления словарём слов 
+
+\label{doc-func-members}
+\Hypertarget{class_dictionary_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_dictionary_a69a2ef06086d5928b5b3ea95dd6d88a2}\index{Dictionary@{Dictionary}!addWord@{addWord}}
+\index{addWord@{addWord}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{addWord()}{addWord()}}
+{\footnotesize\ttfamily \label{class_dictionary_a69a2ef06086d5928b5b3ea95dd6d88a2} 
+void Dictionary\+::add\+Word (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{struct_word}{Word}} \&}]{word}{}\end{DoxyParamCaption})}
+
+
+
+Добавляет слово в словарь 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em word} & Слово для добавления \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::invalid\+\_\+argument} & если слово уже существует или невалидно \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_dictionary_a3eed89d68b246434a05525095307ebe4}\index{Dictionary@{Dictionary}!getRandomWord@{getRandomWord}}
+\index{getRandomWord@{getRandomWord}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{getRandomWord()}{getRandomWord()}}
+{\footnotesize\ttfamily \label{class_dictionary_a3eed89d68b246434a05525095307ebe4} 
+\mbox{\hyperlink{struct_word}{Word}} Dictionary\+::get\+Random\+Word (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Получает случайное слово из словаря 
+
+\begin{DoxyReturn}{Возвращает}
+Случайное слово 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & если словарь пуст \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_dictionary_a80de51f2977956d641805ad429ab7fda}\index{Dictionary@{Dictionary}!getWords@{getWords}}
+\index{getWords@{getWords}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{getWords()}{getWords()}}
+{\footnotesize\ttfamily \label{class_dictionary_a80de51f2977956d641805ad429ab7fda} 
+std\+::vector$<$ \mbox{\hyperlink{struct_word}{Word}} $>$ Dictionary\+::get\+Words (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Получает все слова из словаря 
+
+\begin{DoxyReturn}{Возвращает}
+Вектор всех слов в словаре 
+\end{DoxyReturn}
+\Hypertarget{class_dictionary_a0e96a6e4a03bdc2151f6c2cf4c502be7}\index{Dictionary@{Dictionary}!isEmpty@{isEmpty}}
+\index{isEmpty@{isEmpty}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{isEmpty()}{isEmpty()}}
+{\footnotesize\ttfamily \label{class_dictionary_a0e96a6e4a03bdc2151f6c2cf4c502be7} 
+bool Dictionary\+::is\+Empty (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Проверяет, пуст ли словарь 
+
+\begin{DoxyReturn}{Возвращает}
+true если словарь пуст, false иначе 
+\end{DoxyReturn}
+\Hypertarget{class_dictionary_a7933028a974e4277fd56e25c5cb5c23c}\index{Dictionary@{Dictionary}!removeWord@{removeWord}}
+\index{removeWord@{removeWord}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{removeWord()}{removeWord()}}
+{\footnotesize\ttfamily \label{class_dictionary_a7933028a974e4277fd56e25c5cb5c23c} 
+void Dictionary\+::remove\+Word (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{ru\+Word}{}\end{DoxyParamCaption})}
+
+
+
+Удаляет слово из словаря по русскому слову 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em ru\+Word} & Русское слово для удаления \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & если слово не найдено \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_dictionary_a246e6323f6ac0fa909eae5ffafd92638}\index{Dictionary@{Dictionary}!size@{size}}
+\index{size@{size}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily \label{class_dictionary_a246e6323f6ac0fa909eae5ffafd92638} 
+size\+\_\+t Dictionary\+::size (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Получает количество слов в словаре 
+
+\begin{DoxyReturn}{Возвращает}
+Количество слов 
+\end{DoxyReturn}
+\Hypertarget{class_dictionary_a3ab3f3fa9d05f64db2e2b4cd8ef181e4}\index{Dictionary@{Dictionary}!validate@{validate}}
+\index{validate@{validate}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{validate()}{validate()}}
+{\footnotesize\ttfamily \label{class_dictionary_a3ab3f3fa9d05f64db2e2b4cd8ef181e4} 
+void Dictionary\+::validate (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Валидирует все слова в словаре 
+
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::invalid\+\_\+argument} & если найдено невалидное слово \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_dictionary_a91f3ef9b25e2bfac02b14480eac64e86}\index{Dictionary@{Dictionary}!wordExists@{wordExists}}
+\index{wordExists@{wordExists}!Dictionary@{Dictionary}}
+\doxysubsubsection{\texorpdfstring{wordExists()}{wordExists()}}
+{\footnotesize\ttfamily \label{class_dictionary_a91f3ef9b25e2bfac02b14480eac64e86} 
+bool Dictionary\+::word\+Exists (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{ru\+Word}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Проверяет, существует ли слово в словаре 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em ru\+Word} & Русское слово для проверки \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если слово существует, false иначе 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/projects/trainer/src/Dictionary.\+h\item 
+D\+:/projects/trainer/src/Dictionary.\+cpp\end{DoxyCompactItemize}

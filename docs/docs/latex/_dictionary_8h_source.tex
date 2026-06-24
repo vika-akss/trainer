@@ -1,0 +1,38 @@
+\doxysection{Dictionary.\+h}
+\hypertarget{_dictionary_8h_source}{}\label{_dictionary_8h_source}\index{D:/projects/trainer/src/Dictionary.h@{D:/projects/trainer/src/Dictionary.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_word}{Word}}\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ std::string\ \mbox{\hyperlink{struct_word_a9b2091c9f1990b85ba1d7bb89fcaf6a5}{ru}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00012\ \ \ \ \ std::vector<std::string>\ \mbox{\hyperlink{struct_word_a06439491757217111b676bfd2b8bd563}{en}};\ }
+\DoxyCodeLine{00013\ \};}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00018\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_dictionary}{Dictionary}}\ \{}
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_dictionary_a69a2ef06086d5928b5b3ea95dd6d88a2}{addWord}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{struct_word}{Word}}\&\ word);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_dictionary_a7933028a974e4277fd56e25c5cb5c23c}{removeWord}}(\textcolor{keyword}{const}\ std::string\&\ ruWord);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00038\ \ \ \ \ std::vector<Word>\ \mbox{\hyperlink{class_dictionary_a80de51f2977956d641805ad429ab7fda}{getWords}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{struct_word}{Word}}\ \mbox{\hyperlink{class_dictionary_a3eed89d68b246434a05525095307ebe4}{getRandomWord}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_dictionary_a0e96a6e4a03bdc2151f6c2cf4c502be7}{isEmpty}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_dictionary_a246e6323f6ac0fa909eae5ffafd92638}{size}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_dictionary_a3ab3f3fa9d05f64db2e2b4cd8ef181e4}{validate}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00066\ \ \ \ \ std::vector<Word>\ \mbox{\hyperlink{class_dictionary_acadde58743154fa5b9941d019567a73a}{words}};\ }
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_dictionary_a91f3ef9b25e2bfac02b14480eac64e86}{wordExists}}(\textcolor{keyword}{const}\ std::string\&\ ruWord)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00074\ \};}
+
+\end{DoxyCode}

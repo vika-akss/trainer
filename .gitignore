@@ -1,0 +1,27 @@
+# Сборка
+build/
+cmake-build-*/
+
+# Документация Doxygen (генерируется)
+doc/html/
+
+# Файлы ошибок пользователя
+errors/mistakes.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Компиляция
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
