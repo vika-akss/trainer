@@ -2,7 +2,6 @@
 #include "StringUtils.h"
 #include "Trainer.h"
 #include <iostream>
-#include <map>
 #include <string>
 
 #ifdef _WIN32
@@ -14,60 +13,15 @@ const std::string RED_COLOR = "\033[31m";
 const std::string YELLOW_COLOR = "\033[33m";
 const std::string RESET_COLOR = "\033[0m";
 
-/**
- * @brief Парсит аргументы командной строки
- * @param argc Количество аргументов
- * @param argv Массив аргументов
- * @return Карта аргументов (ключ -> значение)
- */
-std::map<std::string, std::string> parseArguments(int argc, char *argv[]) {
-  std::map<std::string, std::string> args;
-
-  for (int i = 1; i < argc; i++) {
-    std::string arg = argv[i];
-    size_t equalPos = arg.find('=');
-
-    if (equalPos != std::string::npos) {
-      std::string key = arg.substr(0, equalPos);
-      std::string value = arg.substr(equalPos + 1);
-      args[key] = value;
-    }
-  }
-
-  return args;
-}
-
-/**
- * @brief Показывает справку по использованию программы
- */
-void showHelp() {
-  std::cout << "Usage: trainer [options]\n";
-  std::cout << "Options:\n";
-  std::cout << "  --dict=<path>       Path to dictionary JSON file (default: "
-               "dictionaries/basic.json)\n";
-  std::cout << "  --mistakes=<path>   Path to mistakes JSON file (default: "
-               "errors/mistakes.json)\n";
-  std::cout << "  --help              Show this help message\n";
-}
-
-int main(int argc, char *argv[]) {
+int main() {
   try {
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
     SetConsoleCP(CP_UTF8);
 #endif
 
-    auto args = parseArguments(argc, argv);
-
-    if (args.find("--help") != args.end()) {
-      showHelp();
-      return 0;
-    }
-
-    std::string dictPath =
-        args.count("--dict") ? args["--dict"] : "dictionaries/basic.json";
-    std::string mistakesPath =
-        args.count("--mistakes") ? args["--mistakes"] : "errors/mistakes.json";
+    std::string dictPath = "dictionaries/basic.json";
+    std::string mistakesPath = "errors/mistakes.json";
 
     std::cout << "Loading dictionary from: " << dictPath << std::endl;
     Dictionary dictionary = DictionaryManager::loadFromFile(dictPath);
