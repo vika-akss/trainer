@@ -14,8 +14,6 @@ bool StringUtils::isValidCyrillic(const std::string &text) {
   std::vector<int> codepoints = utf8ToCodepoints(text);
 
   for (int codepoint : codepoints) {
-    // Кириллические символы в Unicode: 0x0400 - 0x04FF
-    // Пробел: 0x0020
     bool isCyrillic = (codepoint >= 0x0400 && codepoint <= 0x04FF);
     bool isSpace = (codepoint == 0x0020);
 
@@ -32,7 +30,7 @@ bool StringUtils::isValidCyrillic(const std::string &text) {
 // - Кормен Т. и др. "Алгоритмы: построение и анализ", глава о динамическом
 // программировании
 // - https://en.wikipedia.org/wiki/Levenshtein_distance
-// Реализация выполнена самостоятельно с использованием классического метода
+// Реализация выполнена с использованием классического метода
 // динамического программирования с матрицей dp[i][j].
 int StringUtils::calculateEditDistance(const std::string &s1,
                                        const std::string &s2) {
@@ -166,8 +164,9 @@ std::string StringUtils::highlightErrors(const std::string &expected,
   return result;
 }
 
+// Заимствование: Алгоритм кодирования и декодирования UTF-8.
 // Начало реализации декодирования UTF-8.
-// Формат UTF-8 описан в стандарте RFC 3629.
+// Формат UTF-8 описан в стандарте RFC 3629, а также в общедоступных материалах.
 std::vector<int> StringUtils::utf8ToCodepoints(const std::string &utf8String) {
   std::vector<int> codepoints;
   size_t i = 0;

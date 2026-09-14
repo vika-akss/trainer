@@ -45,7 +45,7 @@ Word Dictionary::getRandomWord() const {
   }
 
   unsigned seed = std::chrono::system_clock::now().time_since_epoch().count();
-  std::mt19937 generator(seed);
+  std::mt19937 generator(seed); //генератор Мерсенна Твистера (алгоритм с хорошим качеством случайности)
   std::uniform_int_distribution<size_t> distribution(0, words.size() - 1);
 
   size_t randomIndex = distribution(generator);

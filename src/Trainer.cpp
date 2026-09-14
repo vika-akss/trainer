@@ -6,6 +6,7 @@
 #include <chrono>
 #include <random>
 #include <iostream>
+#include <filesystem>
 
 Trainer::Trainer(const Dictionary& dictionary, const std::string& mistakesFile)
     : dictionary(dictionary), mistakesFilePath(mistakesFile) {
@@ -75,20 +76,6 @@ bool Trainer::checkAnswer(const Word& word, const std::string& userAnswer) {
         }
     }
 
-    int minDistance = 1000;
-    for (const auto& translation : word.en) {
-        int distance = StringUtils::calculateEditDistance(translation, userAnswer);
-        minDistance = std::min(minDistance, distance);
-    }
-
-    if (minDistance <= 1) {
-        if (!isInMistakes(word.ru)) {
-            addMistake(word);
-            saveMistakes();
-        }
-        return false;
-    }
-
     if (!isInMistakes(word.ru)) {
         addMistake(word);
         saveMistakes();
@@ -106,7 +93,7 @@ void Trainer::loadMistakes() {
 
 void Trainer::saveMistakes() {
     if (mistakesDictionary.isEmpty()) {
-        std::remove(mistakesFilePath.c_str());
+        std::filesystem::remove(mistakesFilePath);
     } else {
         DictionaryManager::saveToFile(mistakesDictionary, mistakesFilePath);
     }
